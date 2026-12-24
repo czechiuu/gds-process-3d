@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+
+# Generated results and local design inputs
+/demo-output*/
+/build/
+/private/
+*.gds
+*.gdsii
+*.oas
+*.blend
+*.blend[0-9]*
+*.step
+*.stp
+*.FCStd
+*.log
+audit*.json
+source_audit.md
+process_plan.json
+process_states.json
