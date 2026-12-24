@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "source": {
+    "gds_sha256": "d421b9604b366c88e5c838c669d5e2e9944e29cdd4545944bfc51aa90349ac5d",
+    "cell": "MEMS_CANTILEVER"
+  },
+  "status": "ready_for_preview",
+  "pending": [],
+  "initial_present": [
+    "substrate"
+  ],
+  "states": [
+    {
+      "id": "01",
+      "title": "Anchor and spacer",
+      "phase": "fabrication",
+      "status": "schematic",
+      "evidence": "Illustrative sequence in prepare.py. Flat, zero-deflection depiction.",
+      "added": [
+        "anchor",
+        "spacer"
+      ],
+      "removed": [],
+      "present": [
+        "substrate",
+        "anchor",
+        "spacer"
+      ]
+    },
+    {
+      "id": "02",
+      "title": "Form perforated beam",
+      "phase": "fabrication",
+      "status": "schematic",
+      "evidence": "Illustrative sequence in prepare.py. Flat, zero-deflection depiction.",
+      "added": [
+        "beam"
+      ],
+      "removed": [],
+      "present": [
+        "substrate",
+        "anchor",
+        "spacer",
+        "beam"
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Pattern Au trace",
+      "phase": "fabrication",
+      "status": "schematic",
+      "evidence": "Illustrative sequence in prepare.py. Flat, zero-deflection depiction.",
+      "added": [
+        "trace"
+      ],
+      "removed": [],
+      "present": [
+        "substrate",
+        "anchor",
+        "spacer",
+        "beam",
+        "trace"
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Remove spacer",
+      "phase": "release",
+      "status": "schematic",
+      "evidence": "Illustrative sequence in prepare.py. Flat, zero-deflection depiction.",
+      "added": [],
+      "removed": [
+        "spacer"
+      ],
+      "present": [
+        "substrate",
+        "anchor",
+        "beam",
+        "trace"
+      ]
+    }
+  ],
+  "order_inferred": false
+}
