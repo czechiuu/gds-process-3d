@@ -1,6 +1,6 @@
 # 从 GDS 版图到三维微纳加工工艺图
 
-[English](README.md) · [悬臂梁示例](examples/cantilever/) · [下载全部示例](https://github.com/czechiuu/gds-process-3d/archive/refs/heads/main.zip) · [MIT 许可](LICENSE)
+[English](README.md) · [悬臂梁示例](examples/cantilever/) · [下载独立示例包（7.83 MB）](https://github.com/czechiuu/gds-process-3d/releases/download/mems-cantilever-v1/MEMS-Cantilever.zip) · [MIT 许可](LICENSE)
 
 给 AI 助手一份 **GDS 版图、图层映射表和工艺记录**，让它用 KLayout 检查图形和孔洞，在 Blender 中按工序搭建模型。各步沿用同一套几何和相机位置，方便你对照论文中的加工步骤。模型可以继续修改，图里的文字和箭头也可以在 SVG 中单独编辑。
 

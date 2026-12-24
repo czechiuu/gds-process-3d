@@ -1,8 +1,10 @@
 # From a five-layer GDSII layout to a released MEMS cantilever
 
-[Project home](../../README.md) · [中文海报](poster.zh-CN.png) · [Download the repository ZIP](https://github.com/czechiuu/gds-process-3d/archive/refs/heads/main.zip)
+[Project home](../../README.md) · [中文海报](poster.zh-CN.png) · [Standalone ZIP (7.83 MB)](https://github.com/czechiuu/gds-process-3d/releases/download/mems-cantilever-v1/MEMS-Cantilever.zip) · [Repository ZIP](https://github.com/czechiuu/gds-process-3d/archive/refs/heads/main.zip)
 
 ![Four process views showing the permanent anchor, sacrificial spacer, perforated beam and gold trace](overview.png)
+
+**Quick start.** Extract the standalone ZIP and open `overview.png`. Its GDS, Blender project and SVG are under `output/`. The links below point to the same files in the repository.
 
 Watch the space beneath the perforated paddle in steps 3 and 4. The orange spacer disappears, while the left anchor stays in place. The illustrated beam is flat after release. All dimensions are synthetic, heights are exaggerated and no mechanical deformation is simulated.
 

@@ -1,6 +1,6 @@
 # GDS to 3D — AI-assisted microfabrication process figures
 
-[中文说明](README.zh-CN.md) · [MEMS example](examples/cantilever/) · [Download all examples](https://github.com/czechiuu/gds-process-3d/archive/refs/heads/main.zip) · [MIT](LICENSE)
+[中文说明](README.zh-CN.md) · [MEMS example](examples/cantilever/) · [Download the standalone example (7.83 MB)](https://github.com/czechiuu/gds-process-3d/releases/download/mems-cantilever-v1/MEMS-Cantilever.zip) · [MIT](LICENSE)
 
 Turn **GDSII layouts and process notes** into a sequence of 3D figures for a paper or presentation. This [Agent Skill](https://agentskills.io/specification) guides an assistant through geometry checks in KLayout, modeling in Blender and editable SVG labeling. Each step uses the same geometry and camera.
 
