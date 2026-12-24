@@ -1,29 +1,31 @@
-# GDS to 3D — AI-assisted microfabrication process figures
+# GDS Process 3D
 
-[中文说明](README.zh-CN.md) · [MEMS example](examples/cantilever/) · [Download the standalone example (7.83 MB)](https://github.com/czechiuu/gds-process-3d/releases/download/mems-cantilever-v1/MEMS-Cantilever.zip) · [MIT](LICENSE)
+**Turn a GDSII layout into an editable 3D model.** Give your AI assistant a layout and a layer map. This [Agent Skill](SKILL.md) uses KLayout to check the geometry and Blender to build a model you can take apart, annotate and render.
 
-Turn **GDSII layouts and process notes** into a sequence of 3D figures for a paper or presentation. This [Agent Skill](https://agentskills.io/specification) guides an assistant through geometry checks in KLayout, modeling in Blender and editable SVG labeling. Each step uses the same geometry and camera.
+[中文说明](README.zh-CN.md) · [Watch the 25-second demo](examples/gallery/demo.md) · [Explore the designs](examples/gallery/) · [MIT](LICENSE)
 
-![GDSII layout beside four steps showing the anchor, perforated beam, gold trace and removal of the orange sacrificial layer](examples/GDS-Process.gif)
+[![A cantilever stays in view as planar layouts become microgears, a comb drive, a ring resonator, an inductor, stretchable interconnects, a micromixer, a mirror and a flip chip](examples/gallery/layout-to-model.webp)](examples/gallery/demo.md)
 
-**Follow the orange layer.** In this synthetic MEMS cantilever, release removes the spacer. The anchor, gold trace and all 20 holes stay in place. Heights are exaggerated and the released beam is shown flat.
+**One skill, many designs.** Start with the [spiral inductor](examples/gallery/spiral/) to see how a lead passes beneath a coil. Open the [cantilever](examples/cantilever/) to see what remains when the orange spacer disappears.
 
-[Inspect the layout](examples/cantilever/layout.svg) · [Get the GDS](https://github.com/czechiuu/gds-process-3d/raw/refs/heads/main/examples/cantilever/cantilever.gds) · [Get the Blender model](https://github.com/czechiuu/gds-process-3d/raw/refs/heads/main/examples/cantilever/cantilever.blend) · [See the exploded view](examples/cantilever/step-05.png)
+## Try it
 
-## Install the skill
-
-With Node.js and the [Skills CLI](https://skills.sh/docs/cli), run this in your project directory and select your agent.
+Install the skill in your project with [Node.js](https://nodejs.org/) and the [Skills CLI](https://skills.sh/docs/cli). Choose your agent when prompted.
 
 ```sh
 npx skills add czechiuu/gds-process-3d
 ```
 
-This installs the instructions and example files. Install [KLayout](https://www.klayout.de/) and [Blender](https://www.blender.org/) separately to use the local rendering workflow. You can inspect the [finished figures](examples/cantilever/overview.png) without installing anything.
+Install [KLayout](https://www.klayout.de/) and [Blender](https://www.blender.org/) separately for local modeling. Then give your agent this prompt.
+
+> Use gds-process-3d on the bundled spiral inductor. Read spiral.gds and process_plan.json in examples/gallery/spiral. Trace the connection from the center via to the lower pad. Show the assembled and exploded views from the same angle, then save the editable Blender model.
+
+[Browse the layout and layer map](examples/gallery/README.md) · [Open a finished Blender example](https://github.com/czechiuu/gds-process-3d/releases/download/mems-cantilever-v1/MEMS-Cantilever.zip)
 
 <details>
-<summary>Manual installation for Codex, Claude Code and other clients</summary>
+<summary>Manual installation for Codex or Claude Code</summary>
 
-Choose **one** command from your project root.
+Run the command for your agent from the project root.
 
 ```sh
 # Codex
@@ -33,68 +35,63 @@ git clone https://github.com/czechiuu/gds-process-3d.git .agents/skills/gds-proc
 git clone https://github.com/czechiuu/gds-process-3d.git .claude/skills/gds-process-3d
 ```
 
-For a ZIP download, extract the folder, rename it to `gds-process-3d` and place it in the appropriate skills directory. [SKILL.md](SKILL.md) should be directly inside that folder. [agents/openai.yaml](agents/openai.yaml) provides optional display and invocation settings.
+For a [ZIP installation](https://github.com/czechiuu/gds-process-3d/archive/refs/heads/main.zip), extract and rename the folder to `gds-process-3d`, then place it under the corresponding skills directory. [SKILL.md](SKILL.md) belongs directly inside that folder.
 
-[Codex skill discovery](https://learn.chatgpt.com/docs/build-skills) · [Claude Code project skills](https://code.claude.com/docs/en/skills) · [Agent Skills format](https://agentskills.io/specification)
+[Codex skills](https://learn.chatgpt.com/docs/build-skills) · [Claude Code skills](https://code.claude.com/docs/en/skills) · [Agent Skills specification](https://agentskills.io/specification)
 
 </details>
 
-## Try it without a private layout
+## What can you see in 3D?
 
-### MEMS cantilever
+| Design | Look for |
+| --- | --- |
+| [Microgears](examples/gallery/gears/) · [Comb drive](examples/gallery/comb/) · [Micromirror](examples/gallery/mirror/) | Clearances between moving parts, interleaved fingers and the two hinge axes |
+| [Ring resonator](examples/gallery/ring/) · [Spiral inductor](examples/gallery/spiral/) | Waveguide gaps and the crossover beneath a winding |
+| [Micromixer](examples/gallery/mixer/) · [Stretchable interconnects](examples/gallery/flex/) · [Flip chip](examples/gallery/flip/) | Channel walls, serpentine bridges and copper pillars under the die |
 
-[Download the repository ZIP](https://github.com/czechiuu/gds-process-3d/archive/refs/heads/main.zip) and extract it. In [examples/cantilever](examples/cantilever/), open `cantilever.blend` and switch between frames **1–4** for the process or **5** for the exploded view. Edit the labels and arrows in `overview.svg` with Inkscape. Keep the four linked PNGs next to it.
+The gallery uses synthetic layouts with illustrative heights and colors. The film shows the modeling sequence in animation. Each example has its own scale.
 
-[Rebuild this example](examples/cantilever/README.md) to see how the layer map, explicit process record and 3D model fit together.
+## Show a process step by step
 
-### Assembly and removal
+![A perforated cantilever on a temporary orange spacer. The last view reveals the gap beneath the beam.](examples/GDS-Process.gif)
 
-![Four matched views of a removable orange locator, perforated frame and guide ring](examples/preview.png)
+The same five layers tell a fabrication story. Open `output/cantilever.blend` in the [standalone example](https://github.com/czechiuu/gds-process-3d/releases/download/mems-cantilever-v1/MEMS-Cantilever.zip). Frames **1–4** show the process. Frame **5** separates the layers before release. All 20 beam holes stay open. Edit the labels in `output/overview.svg` with the linked PNGs beside it.
 
-The second example puts the locator and frame on different datatypes of the same GDS layer. Only the locator disappears in the final step. Run these commands from the skill root with Python 3.10+, KLayout with embedded Python and Blender.
+[Rebuild the cantilever](examples/cantilever/) · [Inspect its GDSII layout](examples/cantilever/layout.svg) · [See the exploded view](examples/cantilever/step-05.png)
+
+## Bring your own layout
+
+| If you have | Ask for |
+| --- | --- |
+| A GDSII file | Top cells, layer/datatype pairs, holes and a planar preview |
+| A layer map with retained regions, materials, elevations and thicknesses | An editable model and an exploded view |
+| Process notes describing additions and removals | Matched views of each step, clean renders and editable SVG labels |
+
+Layer numbers alone do not specify mask polarity, material or process order. The agent checks missing information with you and adapts the geometry to your design. The examples illustrate geometry and process states. They do not predict performance or verify manufacturability.
+
+**Keep private layouts local.** The bundled scripts run locally. Audit files can contain absolute paths, layout text and reconstructable geometry. Check your agent's data handling before sharing a design.
+
+<details>
+<summary>Reproduce the examples and run the checks</summary>
+
+Use Python 3.10+, KLayout with embedded Python and Blender for the assembly demo. Its locator and frame use different datatypes on the same layer. Only the locator disappears.
 
 ```sh
 python scripts/check_environment.py
 python examples/run_demo.py --output demo-output
 ```
 
-Open `demo-output/fixture.blend` or `demo-output/overview.svg`. To inspect geometry and process states without Blender, run `python examples/run_demo.py --no-render --output demo-output-audit`. Use a fresh directory on each run.
-
-The environment check searches common installation folders and the system path. If an executable appears as `null`, set `KLAYOUT_BIN` or `BLENDER_BIN` to its full path. The check only locates programs. The demo exercises them.
-
-## Use your own layout
-
-Give your agent the GDS file, layer map and process notes. Try this prompt.
-
-> Check my top cell, layer/datatype pairs and holes. Use my process notes to identify what stays and what is removed at each step. Flag missing information before modeling. Show a low-resolution preview from one camera, then deliver an editable Blender model, clean renders and SVG labels. List any exaggerated thicknesses.
-
-| What you provide | What the assistant can produce |
-| --- | --- |
-| GDS alone | Candidate cells, geometry audit and an unordered layer preview |
-| GDS and an explicit process plan | A list of parts present at each step, with uncertainties flagged |
-| Confirmed layer mapping, geometry, process notes and an accessible 3D tool | A design-specific model, matched renders and editable labels |
-
-**Why the notes matter.** GDS layer numbers alone cannot tell you which material a layer represents, its mask polarity or when it is removed. Both example renderers are specific to their layouts. The assistant builds a model for your design using an available local CLI or a connected CAD or Blender MCP tool.
-
-## Reproduce and verify
-
-- [Commands and JSON fields](references/contracts.md) for geometry inspection and process validation
-- [Assembly walkthrough](references/synthetic-example.md) with expected states and checks
-- [Modeling and rendering](references/model-and-render.md) for preserving holes, alignment and visibility
-
-The assembly demo was tested on Windows with Python 3.13, KLayout 0.30.12 and Blender 5.2.1. The cantilever example was tested on Linux with Python 3.12, the KLayout 0.30.12 Python package and Blender 4.3.2. Agent hosts and MCP integrations have not been tested end to end.
-
-Run the two test suites independently. Substitute your KLayout executable name if needed.
+Open `demo-output/fixture.blend` or `demo-output/overview.svg`. Use a fresh output directory each time. For a geometry-only run, use `python examples/run_demo.py --no-render --output demo-output-audit`. If discovery returns `null`, set `KLAYOUT_BIN` or `BLENDER_BIN` to the executable path.
 
 ```sh
 python scripts/test_validate_process.py
 klayout -b -r scripts/test_inspect_gds.py
 ```
 
-**Privacy.** The bundled geometry, validation and rendering scripts run locally. Audit files may contain paths, layout text and reconstructable geometry. Keep proprietary files out of public repositories and check how your agent handles data before sharing a design.
+[Gallery checks](examples/gallery/) · [Commands and JSON fields](references/contracts.md) · [Assembly walkthrough](references/synthetic-example.md) · [Modeling and rendering](references/model-and-render.md)
 
-## Feedback and license
+The assembly demo was tested on Windows with Python 3.13, KLayout 0.30.12 and Blender 5.2.1. The cantilever and gallery were checked on Linux with Python 3.12, the KLayout 0.30.12 Python package and Blender 4.3.2. Agent hosts and MCP integrations have not been tested end to end.
 
-If you find a geometry problem, [open an issue](https://github.com/czechiuu/gds-process-3d/issues) with a synthetic example and your tool versions. If the skill helps you illustrate a process, a GitHub star is welcome.
+</details>
 
-[Lab website](https://www.microroboticsliu.com/) · [MIT License](LICENSE) · Copyright © 2026 czechiuu
+[Report an issue with a synthetic layout](https://github.com/czechiuu/gds-process-3d/issues) · [Lab website](https://www.microroboticsliu.com/) · [MIT License](LICENSE) · © 2026 czechiuu

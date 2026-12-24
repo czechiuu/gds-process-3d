@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "source": {
+    "gds_sha256": "57b9aedf6da24995ce80fa4937988317264d3ad9f279ca2b337b9d4b0bf51b50",
+    "cell": "SPIRAL"
+  },
+  "parts": [
+    {
+      "id": "Inductor substrate",
+      "material": "graphite",
+      "source": {
+        "kind": "gds",
+        "layer_key": "1/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 7,
+      "display_z_um": -9,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Passivation",
+      "material": "navy",
+      "source": {
+        "kind": "gds",
+        "layer_key": "2/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 2,
+      "display_z_um": -2,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Crossover feed",
+      "material": "gold",
+      "source": {
+        "kind": "gds",
+        "layer_key": "3/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 3,
+      "display_z_um": 0,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Central via and landing",
+      "material": "gold",
+      "source": {
+        "kind": "gds",
+        "layer_key": "4/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 7,
+      "display_z_um": 3,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Upper pad support",
+      "material": "navy",
+      "source": {
+        "kind": "gds",
+        "layer_key": "5/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 10,
+      "display_z_um": 0,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Coil supports",
+      "material": "navy",
+      "source": {
+        "kind": "gds",
+        "layer_key": "6/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 10,
+      "display_z_um": 0,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Copper winding",
+      "material": "copper",
+      "source": {
+        "kind": "gds",
+        "layer_key": "7/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 8,
+      "display_z_um": 10,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Gold bond pads",
+      "material": "gold",
+      "source": {
+        "kind": "gds",
+        "layer_key": "8/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 2,
+      "display_z_um": 18,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Via cap",
+      "material": "gold",
+      "source": {
+        "kind": "gds",
+        "layer_key": "9/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 2,
+      "display_z_um": 18,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    }
+  ],
+  "initial_present": [
+    "Inductor substrate"
+  ],
+  "steps": [
+    {
+      "id": "01",
+      "title": "Show Passivation",
+      "phase": "assembly",
+      "add": [
+        "Passivation"
+      ],
+      "remove": [],
+      "status": "schematic",
+      "evidence": "Schematic stack by base height. Visual assembly only."
+    },
+    {
+      "id": "02",
+      "title": "Show Crossover feed, Upper pad support, Coil supports",
+      "phase": "assembly",
+      "add": [
+        "Crossover feed",
+        "Upper pad support",
+        "Coil supports"
+      ],
+      "remove": [],
+      "status": "schematic",
+      "evidence": "Schematic stack by base height. Visual assembly only."
+    },
+    {
+      "id": "03",
+      "title": "Show Central via and landing",
+      "phase": "assembly",
+      "add": [
+        "Central via and landing"
+      ],
+      "remove": [],
+      "status": "schematic",
+      "evidence": "Schematic stack by base height. Visual assembly only."
+    },
+    {
+      "id": "04",
+      "title": "Show Copper winding",
+      "phase": "assembly",
+      "add": [
+        "Copper winding"
+      ],
+      "remove": [],
+      "status": "schematic",
+      "evidence": "Schematic stack by base height. Visual assembly only."
+    },
+    {
+      "id": "05",
+      "title": "Show Gold bond pads, Via cap",
+      "phase": "assembly",
+      "add": [
+        "Gold bond pads",
+        "Via cap"
+      ],
+      "remove": [],
+      "status": "schematic",
+      "evidence": "Schematic stack by base height. Visual assembly only."
+    }
+  ]
+}

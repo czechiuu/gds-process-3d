@@ -1,24 +1,26 @@
-# 从 GDS 版图到三维微纳加工工艺图
+# GDS Process 3D · 从二维版图到可编辑的三维模型
 
-[English](README.md) · [悬臂梁示例](examples/cantilever/) · [下载独立示例包（7.83 MB）](https://github.com/czechiuu/gds-process-3d/releases/download/mems-cantilever-v1/MEMS-Cantilever.zip) · [MIT 许可](LICENSE)
+给 AI 助手一份 **GDSII 版图和图层表**，让它用 KLayout 核对几何，在 Blender 中把图层搭成独立零件。你可以隐藏某层看内部走线，拆开模型看层间关系，也可以根据工艺记录制作论文插图。
 
-给 AI 助手一份 **GDS 版图、图层映射表和工艺记录**，让它用 KLayout 检查图形和孔洞，在 Blender 中按工序搭建模型。各步沿用同一套几何和相机位置，方便你对照论文中的加工步骤。模型可以继续修改，图里的文字和箭头也可以在 SVG 中单独编辑。
+[English](README.md) · [看 25 秒演示（英文）](examples/gallery/demo.md) · [浏览示例与版图](examples/gallery/) · [MIT 许可](LICENSE)
 
-![同一份 GDS 版图对应四步工艺，依次展示锚点和牺牲层、带孔悬臂梁、金走线与释放后的结构](examples/GDS-Process.gif)
+[![悬臂梁保持在左上角，微齿轮、梳齿、微环、电感、柔性互连、微流道、微镜与倒装芯片从平面版图逐渐立起](examples/gallery/layout-to-model.webp)](examples/gallery/demo.md)
 
-**看最后两帧的橙色牺牲层。** 去除它后，左侧锚点仍然固定，梁端的 20 个孔和金走线保持原位。这是一份合成版图，厚度经过夸张。示意图假设释放后悬臂梁保持平直，未模拟实际形变。
+**一套技能，多种设计。** 想看线圈中心的引线如何从下方穿出，可以从[螺旋电感](examples/gallery/spiral/)开始。想看去除牺牲层后哪些结构还留在原处，可以打开[微悬臂梁](examples/cantilever/)。
 
-[看二维版图](examples/cantilever/layout.svg) · [看爆炸图](examples/cantilever/step-05.png) · [下载 GDS](https://github.com/czechiuu/gds-process-3d/raw/refs/heads/main/examples/cantilever/cantilever.gds) · [下载 Blender 模型](https://github.com/czechiuu/gds-process-3d/raw/refs/heads/main/examples/cantilever/cantilever.blend) · [中文海报](examples/cantilever/poster.zh-CN.png)
+## 安装并试用
 
-## 安装 Skill
-
-已安装 Node.js 的用户可以在项目根目录运行以下命令，再选择使用的 AI 助手。
+安装 [Node.js](https://nodejs.org/) 后，在项目目录运行以下命令，按提示选择使用的 AI 助手。
 
 ```sh
 npx skills add czechiuu/gds-process-3d
 ```
 
-这条命令安装 Skill 和示例。要在本地生成三维图，还需单独安装 [KLayout](https://www.klayout.de/) 和 [Blender](https://www.blender.org/)。也可以先[查看四步工艺图](examples/cantilever/overview.png)。
+本地建模还需要单独安装 [KLayout](https://www.klayout.de/) 和 [Blender](https://www.blender.org/)。装好后，可以把下面这段话发给助手。
+
+> 用 gds-process-3d 读取自带示例 examples/gallery/spiral 里的 spiral.gds 和 process_plan.json。找到线圈中心的过孔，沿着底层引线追踪到右下焊盘。用同一视角给我一张装配图和一张爆炸图，再保存可编辑的 Blender 模型。
+
+[查看版图与层高表](examples/gallery/README.md) · [下载做好的悬臂梁模型](https://github.com/czechiuu/gds-process-3d/releases/download/mems-cantilever-v1/MEMS-Cantilever.zip)
 
 <details>
 <summary>手动安装到 Codex 或 Claude Code</summary>
@@ -33,53 +35,59 @@ git clone https://github.com/czechiuu/gds-process-3d.git .agents/skills/gds-proc
 git clone https://github.com/czechiuu/gds-process-3d.git .claude/skills/gds-process-3d
 ```
 
-如果通过 ZIP 下载，解压后将文件夹改名为 `gds-process-3d`，放在对应的 skills 目录，确保 [SKILL.md](SKILL.md) 直接位于该文件夹中。
+也可以[下载仓库 ZIP](https://github.com/czechiuu/gds-process-3d/archive/refs/heads/main.zip)，解压后将文件夹改名为 `gds-process-3d`，放入对应的 skills 目录。确保 [SKILL.md](SKILL.md) 直接位于该文件夹中。
 
 </details>
 
-## 不用自己的版图也可以试
+## 选一个接近你课题的结构
 
-### 示例一 · MEMS 悬臂梁
+| 示例 | 在三维视图里看什么 |
+| --- | --- |
+| [微齿轮组](examples/gallery/gears/) · [梳齿驱动器](examples/gallery/comb/) · [扫描微镜](examples/gallery/mirror/) | 轮齿间隙、交错梳齿和两条正交转轴 |
+| [微环谐振器](examples/gallery/ring/) · [螺旋电感](examples/gallery/spiral/) | 波导与微环的间隙、线圈下方的跨线 |
+| [微流控混合器](examples/gallery/mixer/) · [柔性互连](examples/gallery/flex/) · [倒装芯片](examples/gallery/flip/) | 流道边界、蛇形桥和芯片下方的铜柱 |
 
-[下载仓库 ZIP](https://github.com/czechiuu/gds-process-3d/archive/refs/heads/main.zip) 并解压，进入 [examples/cantilever](examples/cantilever/)。
+[查看高清中文图集](examples/gallery/gallery-cn.webp)。示例均为合成版图，颜色和层高用于说明结构关系，器件分别取景。视频用动画演示建模过程，时长不代表实际计算耗时。
 
-- 用 KLayout 打开 `cantilever.gds`，检查 5 个图层和梁端的 20 个孔。
-- 用 Blender 打开 `cantilever.blend`，第 1–4 帧是四步工艺，第 5 帧是释放前的爆炸图。
-- 用 Inkscape 打开 `overview.svg` 修改文字和箭头。请把四张引用的 PNG 与 SVG 放在同一个目录。
+## 从同一个模型生成工艺图
 
-在仓库根目录运行以下命令可重新生成示例。此处使用独立的 KLayout Python 包，测试环境为 Linux、Python 3.12 和 Blender 4.3.2。
+![悬臂梁制作与释放过程，最后去除橙色牺牲层，保留锚点、金走线和梁端通孔](examples/GDS-Process.gif)
 
-```sh
-python -m pip install klayout==0.30.12
-python examples/cantilever/prepare.py build/cantilever
-blender --background --factory-startup --disable-autoexec --python-exit-code 1 --python examples/cantilever/render.py -- build/cantilever
-```
+解压[悬臂梁独立示例包](https://github.com/czechiuu/gds-process-3d/releases/download/mems-cantilever-v1/MEMS-Cantilever.zip)，在 Blender 中打开 `output/cantilever.blend`。第 **1–4 帧**是加工与释放过程，第 **5 帧**是释放前的爆炸图。橙色牺牲层移除后，梁端的 20 个孔仍然贯通。用 Inkscape 打开 `output/overview.svg` 可以修改文字和箭头，请保留同目录的 PNG。
 
-只检查几何和工艺状态时，执行前两条即可。想先快速预览，可在第三条命令末尾追加 `--draft`。每次重新生成请选择新目录。
+[重新生成悬臂梁](examples/cantilever/) · [二维版图](examples/cantilever/layout.svg) · [爆炸图](examples/cantilever/step-05.png) · [中文海报](examples/cantilever/poster.zh-CN.png)
 
-### 示例二 · 装配与移除
+## 换成自己的版图
 
-![定位柱和框架属于同一个 GDS 层的不同 datatype，最后只移除定位柱](examples/preview.png)
+| 提供的资料 | 可以让助手完成的工作 |
+| --- | --- |
+| GDSII 文件 | 检查顶层单元、图层与 datatype、孔洞及平面轮廓 |
+| 再提供保留区域、材料、底面高度与厚度 | 建立可编辑的三维模型，生成装配图和爆炸图 |
+| 再补充逐步新增、保留和移除的工艺记录 | 用同一视角生成各步渲染图和可编辑 SVG 标注 |
 
-定位柱和框架使用同一图层编号和不同的 datatype。最后一步移除橙色定位柱，保留框架和导向环。这个示例需要 Python 3.10 或以上版本、带内置 Python 的 KLayout 应用和 Blender。
+仅凭图层编号无法确定材料、掩模极性或工艺顺序。助手会先核对缺失信息，再根据你的设计建模。示例用于几何和工艺示意，不涉及器件性能仿真或可制造性验证。
+
+**保护版图。** 随附脚本在本地运行。检查文件可能包含路径、文字和可重建的几何坐标。请勿将保密数据提交到公开仓库，使用 AI 助手前请确认其数据处理方式。
+
+<details>
+<summary>复现装配示例与运行测试</summary>
+
+装配示例需要 Python 3.10 或以上版本、带内置 Python 的 KLayout 应用和 Blender。定位柱与框架使用相同的图层编号和不同的 datatype，最后一步仅移除定位柱。
 
 ```sh
 python scripts/check_environment.py
 python examples/run_demo.py --output demo-output
 ```
 
-缺少 Blender 时，可用 `python examples/run_demo.py --no-render --output demo-output-audit` 运行几何和工艺检查。若环境检测返回 `null`，可通过 `KLAYOUT_BIN` 或 `BLENDER_BIN` 指定程序完整路径。
+打开 `demo-output/fixture.blend` 或 `demo-output/overview.svg`。每次运行请选择新目录。没有 Blender 时，可以执行 `python examples/run_demo.py --no-render --output demo-output-audit`。若环境检测返回 `null`，可用 `KLAYOUT_BIN` 或 `BLENDER_BIN` 指定程序路径。
 
-## 用自己的 GDS 画图
+```sh
+python scripts/test_validate_process.py
+klayout -b -r scripts/test_inspect_gds.py
+```
 
-提供版图、图层映射和工艺说明后，可以直接向助手提出以下要求。
+[图集示例检查](examples/gallery/) · [文件格式与命令](references/contracts.md) · [装配示例](references/synthetic-example.md) · [建模与渲染说明](references/model-and-render.md)
 
-> 先检查顶层单元、图层与 datatype、孔洞及套准关系。根据工艺记录列出每一步新增、保留和移除的结构。缺失的材料、掩模极性和工艺顺序请先向我确认。先给出统一视角的低分辨率预览，再输出可编辑的 Blender 模型、无标注渲染图和带可编辑文字与箭头的 SVG，并注明哪些厚度经过夸张。
+</details>
 
-只有 GDS 时，可以检查几何和预览图层。材料、掩模极性与工艺顺序需要从工艺记录中确认。两个示例的渲染脚本都针对各自的结构编写，换用其他器件时，助手需要根据实际版图重新建模。
-
-**版图保密。** 几何检查、状态验证和渲染脚本在本地运行。检查结果可能包含文件路径、版图文字和可重建的几何坐标。请勿把保密版图和生成文件提交到公开仓库，使用 AI 助手前请确认其数据处理方式。
-
-[文件格式与命令](references/contracts.md) · [建模与渲染说明](references/model-and-render.md) · [反馈问题](https://github.com/czechiuu/gds-process-3d/issues) · [实验室主页](https://www.microroboticsliu.com/)
-
-如果这套流程帮你完成了工艺图，欢迎给项目点一颗 Star。
+[反馈问题](https://github.com/czechiuu/gds-process-3d/issues) · [实验室主页](https://www.microroboticsliu.com/) · [MIT 许可](LICENSE) · © 2026 czechiuu

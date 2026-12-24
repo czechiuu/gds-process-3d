@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "source": {
+    "gds_sha256": "7feba672c12c32b6dd67d0a558fe94eb1c7a3f2525f2d64ca7102cc7ea8d8292",
+    "cell": "MIRROR"
+  },
+  "parts": [
+    {
+      "id": "Silicon frame",
+      "material": "graphite",
+      "source": {
+        "kind": "gds",
+        "layer_key": "1/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 10,
+      "display_z_um": 0,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Rotor clearance",
+      "material": "navy",
+      "source": {
+        "kind": "gds",
+        "layer_key": "2/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 8,
+      "display_z_um": 10,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Frame",
+      "material": "teal",
+      "source": {
+        "kind": "gds",
+        "layer_key": "3/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 7,
+      "display_z_um": 18,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Hinged gimbal",
+      "material": "gold",
+      "source": {
+        "kind": "gds",
+        "layer_key": "4/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 7,
+      "display_z_um": 18,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Mirror plate",
+      "material": "blue",
+      "source": {
+        "kind": "gds",
+        "layer_key": "5/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 7,
+      "display_z_um": 18,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Mirror coating",
+      "material": "silver",
+      "source": {
+        "kind": "gds",
+        "layer_key": "6/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 2,
+      "display_z_um": 25,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Contact pads",
+      "material": "gold",
+      "source": {
+        "kind": "gds",
+        "layer_key": "7/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 2,
+      "display_z_um": 25,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Metal trims",
+      "material": "aqua",
+      "source": {
+        "kind": "gds",
+        "layer_key": "8/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 1,
+      "display_z_um": 25,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Gimbal recess",
+      "material": "copper",
+      "source": {
+        "kind": "gds",
+        "layer_key": "9/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 1,
+      "display_z_um": 25,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    }
+  ],
+  "initial_present": [
+    "Silicon frame"
+  ],
+  "steps": [
+    {
+      "id": "01",
+      "title": "Show Rotor clearance",
+      "phase": "assembly",
+      "add": [
+        "Rotor clearance"
+      ],
+      "remove": [],
+      "status": "schematic",
+      "evidence": "Schematic stack by base height. Visual assembly only."
+    },
+    {
+      "id": "02",
+      "title": "Show Frame, Hinged gimbal, Mirror plate",
+      "phase": "assembly",
+      "add": [
+        "Frame",
+        "Hinged gimbal",
+        "Mirror plate"
+      ],
+      "remove": [],
+      "status": "schematic",
+      "evidence": "Schematic stack by base height. Visual assembly only."
+    },
+    {
+      "id": "03",
+      "title": "Show Mirror coating, Contact pads, Metal trims, Gimbal recess",
+      "phase": "assembly",
+      "add": [
+        "Mirror coating",
+        "Contact pads",
+        "Metal trims",
+        "Gimbal recess"
+      ],
+      "remove": [],
+      "status": "schematic",
+      "evidence": "Schematic stack by base height. Visual assembly only."
+    }
+  ]
+}

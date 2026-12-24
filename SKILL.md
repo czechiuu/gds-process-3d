@@ -1,10 +1,10 @@
 ---
 name: gds-process-3d
-description: Create editable 3D microfabrication process figures from GDS/GDSII layouts and process records. Use for layer-by-layer fabrication, assembly, release, exploded views and operating-state illustrations. Audit geometry and flag missing process evidence before modeling. Excludes mask sign-off and electrical simulation.
+description: Build editable 3D models and fabrication figures from GDS/GDSII layouts, layer maps and process records with KLayout and Blender. Use for layer-by-layer fabrication, assembly, release, exploded views and operating-state illustrations. Audit geometry and flag missing process evidence before modeling. Excludes mask sign-off and electrical simulation.
 license: MIT
 ---
 
-# GDS to 3D process figures
+# GDS Process 3D
 
 Build one editable model from the layout. Derive each state from the same geometry so that the only visible changes are the ones supported by the process record. Match the requested deliverables and the language of the user.
 
@@ -46,4 +46,10 @@ Reopen the saved model and inspect actual renders at their intended size. Compar
 
 For a complete figure request, provide the editable model, reproducible scripts and resources, an overview, individual clean renders, editable labels, and a brief record of sources and assumptions. Mark exaggerated dimensions as schematic. If transparency is requested, inspect the alpha channel and shadows over a contrasting background. State which checks actually ran.
 
-For a worked offline example, see [the synthetic walkthrough](references/synthetic-example.md). The example demonstrates one explicit sequence. Its settings are local to that design.
+## 5. Try a bundled example
+
+- For layer stacks and static models, see the [model gallery](examples/gallery/README.md). Its preparation and Blender export scripts use the named synthetic examples only. For a request to try the skill without a private file, the spiral inductor shows how the center connection runs beneath the winding.
+- For a fabrication sequence with release and an exploded view, see the [cantilever](examples/cantilever/README.md).
+- For a removable fixture using different datatypes on one layer, see the [assembly walkthrough](references/synthetic-example.md).
+
+Use each example's settings only for the corresponding design.

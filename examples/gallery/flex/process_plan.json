@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "source": {
+    "gds_sha256": "d5d120a8e048f8d5e0c52f3d42137a939674a77905388d8da78e4a4b63593794",
+    "cell": "FLEX"
+  },
+  "parts": [
+    {
+      "id": "Island web",
+      "material": "teal",
+      "source": {
+        "kind": "gds",
+        "layer_key": "1/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 4,
+      "display_z_um": 0,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Bridge conductors",
+      "material": "gold",
+      "source": {
+        "kind": "gds",
+        "layer_key": "2/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 3,
+      "display_z_um": 4,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Microdies",
+      "material": "navy",
+      "source": {
+        "kind": "gds",
+        "layer_key": "3/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 9,
+      "display_z_um": 7,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Die cap",
+      "material": "aqua",
+      "source": {
+        "kind": "gds",
+        "layer_key": "4/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 2,
+      "display_z_um": 16,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Contacts",
+      "material": "gold",
+      "source": {
+        "kind": "gds",
+        "layer_key": "5/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 2,
+      "display_z_um": 16,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Central inlay",
+      "material": "teal",
+      "source": {
+        "kind": "gds",
+        "layer_key": "6/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 1,
+      "display_z_um": 18,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    }
+  ],
+  "initial_present": [
+    "Island web"
+  ],
+  "steps": [
+    {
+      "id": "01",
+      "title": "Show Bridge conductors",
+      "phase": "assembly",
+      "add": [
+        "Bridge conductors"
+      ],
+      "remove": [],
+      "status": "schematic",
+      "evidence": "Schematic stack by base height. Visual assembly only."
+    },
+    {
+      "id": "02",
+      "title": "Show Microdies",
+      "phase": "assembly",
+      "add": [
+        "Microdies"
+      ],
+      "remove": [],
+      "status": "schematic",
+      "evidence": "Schematic stack by base height. Visual assembly only."
+    },
+    {
+      "id": "03",
+      "title": "Show Die cap, Contacts",
+      "phase": "assembly",
+      "add": [
+        "Die cap",
+        "Contacts"
+      ],
+      "remove": [],
+      "status": "schematic",
+      "evidence": "Schematic stack by base height. Visual assembly only."
+    },
+    {
+      "id": "04",
+      "title": "Show Central inlay",
+      "phase": "assembly",
+      "add": [
+        "Central inlay"
+      ],
+      "remove": [],
+      "status": "schematic",
+      "evidence": "Schematic stack by base height. Visual assembly only."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 interface:
-  display_name: "GDS 3D Process Figures"
-  short_description: "Create editable 3D fabrication figures from GDS layouts"
-  default_prompt: "Use $gds-process-3d to check my layout and process notes, preview the fabrication sequence, and deliver an editable model and labeled figures."
+  display_name: "GDS Process 3D"
+  short_description: "Turn GDSII layouts into editable 3D models and figures"
+  default_prompt: "Use $gds-process-3d to check my GDSII layout and layer map, then build an editable 3D model. Show an exploded view and identify any assumptions about thickness or material."
 policy:
   allow_implicit_invocation: true

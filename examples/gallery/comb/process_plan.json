@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "source": {
+    "gds_sha256": "b5ba1b0698a44b5fd3f4c386336bdffb5e8888270c2a4e2986398b23a6f85b27",
+    "cell": "COMB"
+  },
+  "parts": [
+    {
+      "id": "Open carrier",
+      "material": "graphite",
+      "source": {
+        "kind": "gds",
+        "layer_key": "1/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 8,
+      "display_z_um": 0,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Stator rail supports",
+      "material": "navy",
+      "source": {
+        "kind": "gds",
+        "layer_key": "2/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 9,
+      "display_z_um": 8,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Suspension anchors",
+      "material": "teal",
+      "source": {
+        "kind": "gds",
+        "layer_key": "3/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 9,
+      "display_z_um": 8,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Fixed electrodes",
+      "material": "gold",
+      "source": {
+        "kind": "gds",
+        "layer_key": "4/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 10,
+      "display_z_um": 17,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Shuttle and flexures",
+      "material": "aqua",
+      "source": {
+        "kind": "gds",
+        "layer_key": "5/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 10,
+      "display_z_um": 17,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Flexure pads",
+      "material": "teal",
+      "source": {
+        "kind": "gds",
+        "layer_key": "6/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 10,
+      "display_z_um": 17,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Wirebond tabs",
+      "material": "gold",
+      "source": {
+        "kind": "gds",
+        "layer_key": "7/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 2,
+      "display_z_um": 27,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Spine traces",
+      "material": "silver",
+      "source": {
+        "kind": "gds",
+        "layer_key": "8/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 1.5,
+      "display_z_um": 27,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Rail stripe",
+      "material": "copper",
+      "source": {
+        "kind": "gds",
+        "layer_key": "9/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 1.4,
+      "display_z_um": 27,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Power terminals",
+      "material": "gold",
+      "source": {
+        "kind": "gds",
+        "layer_key": "10/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 1.6,
+      "display_z_um": 28.4,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Shuttle stripe",
+      "material": "gold",
+      "source": {
+        "kind": "gds",
+        "layer_key": "11/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 1.5,
+      "display_z_um": 27,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    }
+  ],
+  "initial_present": [
+    "Open carrier"
+  ],
+  "steps": [
+    {
+      "id": "01",
+      "title": "Show Stator rail supports, Suspension anchors",
+      "phase": "assembly",
+      "add": [
+        "Stator rail supports",
+        "Suspension anchors"
+      ],
+      "remove": [],
+      "status": "schematic",
+      "evidence": "Schematic stack by base height. Visual assembly only."
+    },
+    {
+      "id": "02",
+      "title": "Show Fixed electrodes, Shuttle and flexures, Flexure pads",
+      "phase": "assembly",
+      "add": [
+        "Fixed electrodes",
+        "Shuttle and flexures",
+        "Flexure pads"
+      ],
+      "remove": [],
+      "status": "schematic",
+      "evidence": "Schematic stack by base height. Visual assembly only."
+    },
+    {
+      "id": "03",
+      "title": "Show Wirebond tabs, Spine traces, Rail stripe, Shuttle stripe",
+      "phase": "assembly",
+      "add": [
+        "Wirebond tabs",
+        "Spine traces",
+        "Rail stripe",
+        "Shuttle stripe"
+      ],
+      "remove": [],
+      "status": "schematic",
+      "evidence": "Schematic stack by base height. Visual assembly only."
+    },
+    {
+      "id": "04",
+      "title": "Show Power terminals",
+      "phase": "assembly",
+      "add": [
+        "Power terminals"
+      ],
+      "remove": [],
+      "status": "schematic",
+      "evidence": "Schematic stack by base height. Visual assembly only."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "source": {
+    "gds_sha256": "cf8ed608c80487ae51ac16785f137c07bef7131ef88b46beb84f041525c44b01",
+    "cell": "MIXER"
+  },
+  "parts": [
+    {
+      "id": "Mixer base",
+      "material": "navy",
+      "source": {
+        "kind": "gds",
+        "layer_key": "1/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 7,
+      "display_z_um": -10,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Channel walls",
+      "material": "silver",
+      "source": {
+        "kind": "gds",
+        "layer_key": "2/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 13,
+      "display_z_um": -3,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Upper inlet",
+      "material": "violet",
+      "source": {
+        "kind": "gds",
+        "layer_key": "3/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 11,
+      "display_z_um": -3,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Lower inlet",
+      "material": "aqua",
+      "source": {
+        "kind": "gds",
+        "layer_key": "4/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 11,
+      "display_z_um": -3,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Mixed stream",
+      "material": "blue",
+      "source": {
+        "kind": "gds",
+        "layer_key": "5/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 11,
+      "display_z_um": -3,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Port rims",
+      "material": "teal",
+      "source": {
+        "kind": "gds",
+        "layer_key": "6/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 3,
+      "display_z_um": 10,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    }
+  ],
+  "initial_present": [
+    "Mixer base"
+  ],
+  "steps": [
+    {
+      "id": "01",
+      "title": "Show Channel walls, Upper inlet, Lower inlet, Mixed stream",
+      "phase": "assembly",
+      "add": [
+        "Channel walls",
+        "Upper inlet",
+        "Lower inlet",
+        "Mixed stream"
+      ],
+      "remove": [],
+      "status": "schematic",
+      "evidence": "Schematic stack by base height. Visual assembly only."
+    },
+    {
+      "id": "02",
+      "title": "Show Port rims",
+      "phase": "assembly",
+      "add": [
+        "Port rims"
+      ],
+      "remove": [],
+      "status": "schematic",
+      "evidence": "Schematic stack by base height. Visual assembly only."
+    }
+  ]
+}

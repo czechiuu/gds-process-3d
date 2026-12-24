@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "source": {
+    "gds_sha256": "17a939aa732aaa3d61dff947e8d3c32ff373db6a5b96d835c705e3513eee2639",
+    "cell": "GEARS"
+  },
+  "parts": [
+    {
+      "id": "Axle carrier",
+      "material": "graphite",
+      "source": {
+        "kind": "gds",
+        "layer_key": "1/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 9,
+      "display_z_um": 0,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Axle seats",
+      "material": "teal",
+      "source": {
+        "kind": "gds",
+        "layer_key": "2/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 3,
+      "display_z_um": 9,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Polished pins",
+      "material": "silver",
+      "source": {
+        "kind": "gds",
+        "layer_key": "3/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 23,
+      "display_z_um": 9,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Wheel",
+      "material": "gold",
+      "source": {
+        "kind": "gds",
+        "layer_key": "4/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 12,
+      "display_z_um": 12,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Pinion",
+      "material": "silver",
+      "source": {
+        "kind": "gds",
+        "layer_key": "5/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 12,
+      "display_z_um": 12,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Bearing seats",
+      "material": "navy",
+      "source": {
+        "kind": "gds",
+        "layer_key": "6/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 3,
+      "display_z_um": 24,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Retention collars",
+      "material": "teal",
+      "source": {
+        "kind": "gds",
+        "layer_key": "7/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 4,
+      "display_z_um": 28,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Pin crowns",
+      "material": "silver",
+      "source": {
+        "kind": "gds",
+        "layer_key": "8/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 2.2,
+      "display_z_um": 32,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Pin inlays",
+      "material": "navy",
+      "source": {
+        "kind": "gds",
+        "layer_key": "9/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 1.0,
+      "display_z_um": 34.2,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    },
+    {
+      "id": "Inner caps",
+      "material": "gold",
+      "source": {
+        "kind": "gds",
+        "layer_key": "10/0"
+      },
+      "physical_thickness_um": null,
+      "display_thickness_um": 1.8,
+      "display_z_um": 35.2,
+      "status": "schematic",
+      "evidence": "Original illustrative layer map. Colors and display heights are schematic."
+    }
+  ],
+  "initial_present": [
+    "Axle carrier"
+  ],
+  "steps": [
+    {
+      "id": "01",
+      "title": "Show Axle seats, Polished pins",
+      "phase": "assembly",
+      "add": [
+        "Axle seats",
+        "Polished pins"
+      ],
+      "remove": [],
+      "status": "schematic",
+      "evidence": "Schematic stack by base height. Visual assembly only."
+    },
+    {
+      "id": "02",
+      "title": "Show Wheel, Pinion",
+      "phase": "assembly",
+      "add": [
+        "Wheel",
+        "Pinion"
+      ],
+      "remove": [],
+      "status": "schematic",
+      "evidence": "Schematic stack by base height. Visual assembly only."
+    },
+    {
+      "id": "03",
+      "title": "Show Bearing seats",
+      "phase": "assembly",
+      "add": [
+        "Bearing seats"
+      ],
+      "remove": [],
+      "status": "schematic",
+      "evidence": "Schematic stack by base height. Visual assembly only."
+    },
+    {
+      "id": "04",
+      "title": "Show Retention collars",
+      "phase": "assembly",
+      "add": [
+        "Retention collars"
+      ],
+      "remove": [],
+      "status": "schematic",
+      "evidence": "Schematic stack by base height. Visual assembly only."
+    },
+    {
+      "id": "05",
+      "title": "Show Pin crowns",
+      "phase": "assembly",
+      "add": [
+        "Pin crowns"
+      ],
+      "remove": [],
+      "status": "schematic",
+      "evidence": "Schematic stack by base height. Visual assembly only."
+    },
+    {
+      "id": "06",
+      "title": "Show Pin inlays",
+      "phase": "assembly",
+      "add": [
+        "Pin inlays"
+      ],
+      "remove": [],
+      "status": "schematic",
+      "evidence": "Schematic stack by base height. Visual assembly only."
+    },
+    {
+      "id": "07",
+      "title": "Show Inner caps",
+      "phase": "assembly",
+      "add": [
+        "Inner caps"
+      ],
+      "remove": [],
+      "status": "schematic",
+      "evidence": "Schematic stack by base height. Visual assembly only."
+    }
+  ]
+}
