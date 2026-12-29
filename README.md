@@ -1,5 +1,7 @@
 # GDS Process 3D
 
+**[Intelligent Micro-Robot Lab · 课题组主页 ↗](https://www.microroboticsliu.com/)** · Shanghai Jiao Tong University
+
 **Turn a GDSII layout into an editable 3D model.** Give your AI assistant a layout and a layer map. This [Agent Skill](SKILL.md) uses KLayout to check the geometry and Blender to build a model you can take apart, annotate and render.
 
 [中文说明](README.zh-CN.md) · [Watch the 25-second demo](examples/gallery/demo.md) · [Explore the designs](examples/gallery/) · [MIT](LICENSE)

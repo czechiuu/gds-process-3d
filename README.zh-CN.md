@@ -1,5 +1,7 @@
 # GDS Process 3D · 从二维版图到可编辑的三维模型
 
+**[上海交通大学 · 刘清坤课题组主页 ↗](https://www.microroboticsliu.com/)**
+
 给 AI 助手一份 **GDSII 版图和图层表**，让它用 KLayout 核对几何，在 Blender 中把图层搭成独立零件。你可以隐藏某层看内部走线，拆开模型看层间关系，也可以根据工艺记录制作论文插图。
 
 [English](README.md) · [看 25 秒演示（英文）](examples/gallery/demo.md) · [浏览示例与版图](examples/gallery/) · [MIT 许可](LICENSE)
